@@ -2,7 +2,7 @@
 const mongoose = require('mongoose');
 const fs = require('fs');
 const path = require('path');
-const Trip = require('./app_server/models/travlr'); // adjust if needed
+const Trip = require('./app_api/models/travlr'); // adjusted as needed
 
 // Connect to MongoDB
 mongoose.connect('mongodb://127.0.0.1/travlr', {
